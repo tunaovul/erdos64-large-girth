@@ -21,7 +21,7 @@ The idea is to put a wide gap between two degree thresholds. Paths of a fixed po
 Suppose otherwise. For integers $`j`$ tending to infinity, set $`t_0=4`$ and $`t_{i+1}=t_i^j`$ for $`0\le i<j`$. Choose a counterexample to the lemma with girth at least $`j`$ and degree sum above $`t_j`$ greater than $`\varepsilon n`$. All little-oh estimates in this section are along this sequence. Among the $`j`$ disjoint degree intervals $`(t_i,t_{i+1}]`$ one carries degree sum at most $`6n/j`$. Write $`d=t_i`$ for its lower endpoint. Let
 
 ```math
-H=\{v:d_G(v)>d^j\},\qquad U=\{v:d<d_G(v)\le d^j\},
+H=\{v:d_G(v)>d^j\},\qquad U=\{v:d\lt d_G(v)\le d^j\},
 \qquad F=G-(H\cup U).
 ```
 
@@ -32,7 +32,7 @@ Thus $`H`$ has degree sum greater than $`\varepsilon n`$ and size at most $`6n/d
 For each fixed power of two $`\ell\ge2`$, let $`Z_\ell`$ consist of the midpoints of length-$`\ell`$ paths with both ends in $`H`$ and all internal vertices in $`F`$. Then
 
 ```math
-\sum_{v\in Z_\ell}(1+d_F(v))=o(n). \tag{1}
+\sum_{v\in Z_\ell}(1+d_F(v))=o(n).\qquad (1)
 ```
 
 Indeed, take a maximal such family disjoint on internal vertices, allowing shared ends. These paths give a simple graph on $`H`$ for $`j>2\ell`$, since parallel edges would yield a cycle of length $`2\ell`$. A power-of-two cycle in this graph would lift to a simple cycle of length multiplied by $`\ell`$, again a power of two. By Liu–Montgomery the family has $`O(|H|)`$ paths. By maximality every eligible path meets a chosen one at an internal vertex. Hence every midpoint lies within distance $`\ell`$ in $`F`$ of a chosen internal vertex. The left side of (1) is $`O_\ell(d^{\ell+1}|H|)=o(n)`$ since $`d\ge4`$.
@@ -41,7 +41,7 @@ Let $`M`$ consist of the vertices of $`F`$ having exactly one neighbor in $`H`$ 
 
 ```math
 |M|\ge\varepsilon n-o(n),\qquad
-|\{v\in V(F)\setminus M:d_F(v)<3\}|=o(n). \tag{2}
+|\{v\in V(F)\setminus M:d_F(v)\lt 3\}|=o(n).\qquad (2)
 ```
 
 Also, vertices of $`F`$ with at least two neighbors in $`M`$ belong to $`Z_4`$ for large $`j`$. Extend the two incident edges to $`H`$ through those neighbors. The resulting walk has no immediate reversal and hence is a path by the girth bound.
@@ -69,19 +69,19 @@ g_i=\sum_{d_F(v)\ge3}(h_i(v)-s_i(v)).
 Every summand in $`g_i`$ is nonnegative, and an arrival that is alone at such a vertex contributes at least one to $`g_i`$. At degree two the change is zero. By (2), for each fixed $`i`$,
 
 ```math
-|A_1|=2|M|,\qquad |A_{i+1}|=|A_i|+g_i+o(n),\qquad |A_i|\le6n. \tag{3}
+|A_1|=2|M|,\qquad |A_{i+1}|=|A_i|+g_i+o(n),\qquad |A_i|\le6n.\qquad (3)
 ```
 
 Consider a fixed $`r=2^k-1`$ with $`k\ge2`$. If $`s_r(v)\ge2`$, follow the two witnessing walks from their starts to $`v`$ and concatenate one with the reverse of the other, extending both outer ends to $`H`$. The distinct arrivals ensure no immediate reversal at $`v`$. For $`j>2r+2`$ this nonbacktracking walk is a path. Hence $`v\in Z_{2r+2}`$, and (1) gives
 
 ```math
-b_r\le g_r+o(n). \tag{4}
+b_r\le g_r+o(n).\qquad (4)
 ```
 
 We give two details ensuring that many arrivals cannot persist at degree two without causing growth. First, for every fixed $`i`$,
 
 ```math
-b_{i+1}\le g_{i+1}+2(b_i+g_i)+o(n). \tag{5}
+b_{i+1}\le g_{i+1}+2(b_i+g_i)+o(n).\qquad (5)
 ```
 
 Single arrivals at degrees at least three are covered by $`g_{i+1}`$. Outside $`Z_4`$, at most one arrival per vertex comes from $`M`$. Thus at a vertex outside $`Z_4`$ with multiple arrivals at least half come from outside $`M`$. The total departures from outside $`M`$ in $`A_{i+1}`$ are at most $`b_i+g_i+o(n)`$ by (2), and $`Z_4`$ costs $`o(n)`$ by (1).
@@ -89,7 +89,7 @@ Single arrivals at degrees at least three are covered by $`g_{i+1}`$. Outside $`
 Second,
 
 ```math
-|A_i|\le b_i+b_{i+1}+b_{i+2}+o(n). \tag{6}
+|A_i|\le b_i+b_{i+1}+b_{i+2}+o(n).\qquad (6)
 ```
 
 Trace each arrival at a member of $`M`$ forward by the unique nonbacktracking continuation until it leaves $`M`$, for at most two steps. Three consecutive vertices of $`M`$ would put the middle one in $`Z_4`$. For each fixed number of steps the tracing is injective, since at a degree-two vertex the outgoing edge determines the incoming one. Thus continuations still in $`M`$ after two steps cost $`o(n)`$ by counting the arrivals at the middle vertex, and arrivals outside $`M`$ at degree below three cost $`o(n)`$ by (2). This proves (6).
@@ -123,7 +123,7 @@ u(d)=\left\lfloor\frac{\max(d-2,0)}2\right\rfloor.
 We have
 
 ```math
-\Phi(J)-(a-1)\sum_{v\in V(J)}u(d_J(v))>0.1n. \tag{7}
+\Phi(J)-(a-1)\sum_{v\in V(J)}u(d_J(v))>0.1n.\qquad (7)
 ```
 
 Indeed $`d/2-a-(a-1)u(d)`$ is increasing with increments at most $`1/2`$, and equals $`0.16`$ at three. At least $`0.99n`$ vertices remain and their degrees have dropped by at most $`0.01n`$ in total. In particular the left side of (7) is at least $`(0.99\cdot0.16-0.01/2)n`$. The subtraction in (7) pays for repeated use of vertices on cycles.
@@ -139,7 +139,7 @@ Delete the piece edges and the vertices of $`X`$ to obtain $`Q'`$. Among induced
 There are $`O_\Delta(L)`$ batches at the scale. Any piece of the last batch existed throughout and met the positions of each earlier batch by maximality. Each such meeting spent two incident edges at a vertex of this piece, out of at most $`1.1L\Delta`$ incident edge ends. Also, over **all** batches,
 
 ```math
-\sum |Y|\le\sum_{v\in V(J)}u(d_J(v)),\qquad \sum |P|\le n. \tag{8}
+\sum |Y|\le\sum_{v\in V(J)}u(d_J(v)),\qquad \sum |P|\le n.\qquad (8)
 ```
 
 Each appearance in $`Y`$ requires current degree at least four and reduces it by at least two. Each vertex in $`P`$ is deleted.
@@ -148,7 +148,7 @@ Place a terminal at each vertex of $`Y`$ and at each degree-three vertex of $`X`
 
 ```math
 \Phi(Q)-\Phi(R)
-\le (1-a)s+(a-1)|Y|+T-z. \tag{9}
+\le (1-a)s+(a-1)|Y|+T-z.\qquad (9)
 ```
 
 In passing to $`Q'`$ we lose $`s`$ piece edges and at most $`T-|Y|`$ extra edges at $`X`$, deleting $`s-|Y|`$ vertices. For each component of $`Q'[P]`$, its internal edges plus its edges to $`R`$ number at most $`a`$ times its order, by comparing $`R`$ with the result of adding that component. For components counted by $`z`$ there is slack at least one since they are trees. Summing gives (9).
@@ -158,7 +158,7 @@ In passing to $`Q'`$ we lose $`s`$ piece edges and at most $`T-|Y|`$ extra edges
 A link is a path of positive length joining positions, internally outside $`S`$ and using no piece edge. We will construct edge-disjoint links of length at most $`L^{1/10}`$. Let $`m`$ count the **distinct** positions incident with at least one of them. We claim
 
 ```math
-m\ge T-z-\frac{n}{L^4}-O_\Delta\left(\frac{|P|}{L^{1/10}}\right). \tag{10}
+m\ge T-z-\frac{n}{L^4}-O_\Delta\left(\frac{|P|}{L^{1/10}}\right).\qquad (10)
 ```
 
 Maximizing $`\Phi`$ will make the error from $`R`$ at most $`n/L^4`$ per batch. This is small enough to sum over $`O_\Delta(L)`$ batches at a scale. We can afford larger errors on $`P`$, whose vertices are deleted permanently.
@@ -185,7 +185,7 @@ If $`m\le(a-1)s`$ in every batch, (9) and (10) imply
 The last two terms sum over the whole process to $`O_\Delta(n/L_0^3+n/L_0^{1/10})`$ by the batch bound, the geometric scales and (8). Once $`L>n`$ the graph is a forest and its potential is nonpositive. Telescoping contradicts (7) and (8) for sufficiently large $`L_0`$. Fix a batch with
 
 ```math
-m>(1/3+\delta)s,\qquad \delta=a-1-1/3=1/150. \tag{11}
+m>(1/3+\delta)s,\qquad \delta=a-1-1/3=1/150.\qquad (11)
 ```
 
 Every retained link joins different pieces, since adding the shorter arc on a single piece would contradict girth. Between two pieces there are at most two links. Indeed, two such links and the shorter arcs between their ends give a nonempty closed trail even if the links intersect, since the edges are distinct. This trail contains a cycle, so its length is at least $`L`$. Since neither arc exceeds $`0.55L`$, each has length at least $`L-2L^{1/10}-0.55L\ge0.43L`$. Three ends pairwise so spaced cannot fit on a piece. Finally, **each link meets at most $`O_\Delta(L^{1/10})`$ other links**, counting shared ends as meetings, by edge-disjointness and the degree bound.
@@ -212,7 +212,7 @@ We repeatedly select paths of $`10t+1`$ links on distinct pieces outside $`B`$. 
 For each search while fewer than $`\alpha N`$ pieces have been retired, start afresh. Remove $`B`$, the exceptions, pieces of original degree below $`\alpha L`$, and retired pieces. Drop forbidden links. In the remaining interval graph delete intervals of current degree below $`\alpha L`$ successively until none remain. The number of distinct covered positions left is greater than
 
 ```math
-(1/3+\delta/2)s. \tag{12}
+(1/3+\delta/2)s.\qquad (12)
 ```
 
 In fact each deleted link costs at most two positions. Removing $`B`$ and the exceptions costs $`o(NL)`$ positions. The low degrees and retirements cost at most $`2\alpha LN+2.2\Delta L\alpha N`$. At most $`N`$ links have been selected altogether because their paths have disjoint piece sets. Hence forbidding meetings costs $`O_\Delta(N L^{1/10})=o(NL)`$. The interval deletions cost at most $`64\alpha LN`$. This proves (12) from (11).
@@ -233,7 +233,7 @@ Fix an entrance $`x`$ in a dense interval. Choose a departing link uniformly amo
 
 ```math
 \mathbb E|\cos(\pi\theta u)|\le
-\exp\{-c\min(1,L^2\|4\theta\|^2)\} \tag{13}
+\exp\{-c\min(1,L^2\|4\theta\|^2)\}\qquad (13)
 ```
 
 for a constant $`c>0`$ depending only on $`\gamma,\Delta`$.
@@ -278,7 +278,7 @@ It follows that
 The integral up to $`1/L`$ is bounded by integrating the Gaussian times $`z`$ to infinity, and the remaining part is exponentially small in $`t`$. Since $`E`$ excluding repeats and meetings has probability bounded below, some path on distinct pieces with mutually vertex-disjoint links has
 
 ```math
-\int_0^1\|4\theta\|F(\theta)\,d\theta=O_\Delta(1/(tL^2)). \tag{14}
+\int_0^1\|4\theta\|F(\theta)\,d\theta=O_\Delta(1/(tL^2)).\qquad (14)
 ```
 
 Fix this path. Let $`f(b)`$ be the probability that a uniformly random subset of its first $`t`$ gains has sum $`b`$. The Fourier polynomial of $`f`$ is the product of the factors $`(1+e^{2\pi i\theta u_i})/2`$, hence has absolute value $`F(\theta)`$. Extracting coefficients by integration, for $`b\equiv b'\pmod4`$ we obtain
@@ -296,7 +296,7 @@ Among any four further gains there is a nonempty group summing to zero modulo fo
 The path has $`10t+2`$ pieces. Once attached by two further links to distinct pieces of $`B`$, use the shorter arc on each of the two end pieces outside $`B`$. Provided all the links are vertex-disjoint, this yields a path between positions on the branch pieces whose attainable lengths contain a step-four progression with
 
 ```math
-\text{least term }\le2tL,\qquad \text{width }\ge7tL. \tag{15}
+\text{least term }\le2tL,\qquad \text{width }\ge7tL.\qquad (15)
 ```
 
 Indeed the short internal turns cost at most $`10tL/20`$, links cost at most $`(10t+3)L^{1/10}`$, the two end arcs cost at most $`1.1L`$, and $`b\le1.1tL`$. All arc choices are independent on distinct pieces. In particular the estimate holds for any later choice of attachments meeting the stated conditions.
@@ -330,7 +330,7 @@ Every resulting closed walk is a simple cycle in $`Q`$. It consists of the paths
 Adding the progressions independently and including the branch arcs gives every fourth integer from $`A`$ to $`A+W`$ for some
 
 ```math
-4\mid A,\qquad 0<A\le k(2tL+1.1L),\qquad W\ge7ktL>A.
+4\mid A,\qquad 0\lt A\le k(2tL+1.1L),\qquad W\ge7ktL>A.
 ```
 
 Indeed the least terms all have the same residue and $`4\mid k`$. The smallest power of two at least $`A`$ is divisible by four and lies below $`2A`$. It is therefore realized by a simple cycle of $`G`$, a contradiction.
