@@ -20,6 +20,8 @@ C'\left(n^{-1/19}+\frac{d(G)+\ell(G)}{n}\right).\qquad (1)
 
 Thus the conclusion at expansion $`n^{-1/20}`$ still holds when $`d(G)+\ell(G)\le\delta n^{19/20}`$ for some absolute $`\delta>0`$, even allowing degrees above three.
 
+**Earlier work.** Nostos proved earlier that large 2-connected graphs with degrees between 3 and a fixed bound and with constant edge expansion, or a logarithmic or power-law expansion profile of dimension above four, have a power-of-two cycle ([doi:10.5281/zenodo.25206144](https://doi.org/10.5281/zenodo.25206144), 15 December 2026, with Lean proofs). The archive [Prixkuri/Erdos-64](https://github.com/Prixkuri/Erdos-64) (14 December 2026, note N404) also gives a written proof for vertex expansion down to $`n^{-1/100}`$ at bounded degree. It uses reservoirs, pruning and three adjustable chains, much as Section 3 does here. For nearly cubic graphs Theorem A lowers the expansion threshold to $`n^{-1/20}`$. It says nothing about graphs with many vertices of degree above three.
+
 **Theorem B.** There is an absolute $`C`$ such that for every positive integer $`k`$, from any power-free graph on $`n`$ vertices one can remove at most
 
 ```math
@@ -27,6 +29,8 @@ C\big(n/k^{1/19}+d(G)+\ell(G)\big)\qquad (2)
 ```
 
 edges leaving components of order at most $`k`$. In particular power-free bridgeless cubic graphs form a hyperfinite family with a polynomial bound on component size. Bridges in series can be numerous without increasing the leaf count.
+
+**Earlier work.** For bounded-degree 2-connected counterexamples Nostos earlier proved partial versions: linearly many disjoint bounded sets with boundary at most $`\varepsilon|S|^{3/4}(\log 2|S|)^b`$, and a positive proportion of vertices in bounded parts of a recursive sparse-cut decomposition ([Prixkuri/Erdos-64](https://github.com/Prixkuri/Erdos-64), notes N043 and N127, 14 December 2026). Section 5 uses the same charging scheme. We have not found an earlier statement that the whole graph can be cut into bounded pieces.
 
 The local fact behind the proof is that, after dealing with small cuts, a short cycle can be replaced by a cycle whose exits fall into at least three classes. Traversals between different classes collectively give length differences of gcd at most two. We connect many disjoint regions, using different choices of exits on different copies. The proof must control the exits lost when previous paths occupy vertices, and count regions hidden by small cuts even when these overlap. We prove Theorem B first.
 
@@ -254,6 +258,8 @@ In particular, the bounded-component conclusion for bridgeless cubic graphs impl
 For each fixed $`h>0`$, a sufficiently large cubic counterexample of expansion at least $`h`$ would have $`\Omega_h(n)`$ disjoint leaf components by (1). At most one of them has order above $`n/2`$, and all the others have order at most $`1/h`$ by their single edge out. Each is a simple 2-connected power-free graph with just one degree-two vertex and all other degrees three. Indeed no leaf component of a cubic graph can be a singleton, and each is bridgeless and subcubic. This pins down a separate obstruction in the presence of bridges.
 
 Conversely, suppose **one** such graph $`T`$ with one degree-two vertex exists. From any connected cubic graph $`B`$ one could construct a cubic counterexample. Replace each edge by a path of length three and attach a separate copy of $`T`$ by one edge from each new vertex to the degree-two vertex of its copy. Every cycle lies in a copy or has length a multiple of three. Moreover a uniform positive expansion bound on the input graphs gives one on the outputs for fixed $`T`$. Partition the output into connected sets, one per original vertex, taking with it its three neighboring new vertices and their copies. Each set has the same size $`b=4+3|T|`$, and the edges between sets represent $`B`$. If a cut has $`q`$ edges then at most $`q`$ sets are split. Let $`I`$ index the whole sets on the smaller side, so $`|I|\le |B|/2`$. The boundary of $`I`$ in $`B`$ is at most $`q+3q`$, allowing three edges per split set. If $`B`$ has expansion at least $`h_0>0`$, the smaller side in the output has size at most $`b(4q/h_0+q)`$. This construction is conditional and supplies no example of $`T`$.
+
+**Earlier work.** The first statement of this section was proved earlier for bounded degree by Nostos (note N125 in [Prixkuri/Erdos-64](https://github.com/Prixkuri/Erdos-64), 14 December 2026), and the construction above is a cubic variant of the reduction in note N303 of the same archive.
 
 The bounded sets in (2) can themselves have extremely few edges to the outside. There is no lower bound here on the surplus of a quotient after contracting them. A cycle of two-port regions illustrates that issue. The gcd argument controls the step size of a progression from repeated crossings, but it does not ensure that the progression reaches twice its starting length. The routing lemma uses expansion precisely to choose how many crossings to use and control the closing cost.
 
