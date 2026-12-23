@@ -38,7 +38,7 @@ The local fact behind the proof is that, after dealing with small cuts, a short 
 |V(J)|\le 10d(J).\qquad (3)
 ```
 
-I use the path and closing argument of [PROOF.md](PROOF.md), Sections 3–4, including its Liu–Montgomery input. Here is a check of the reduction to exactly the configuration used there. It also gives a direct way of handling missing degrees.
+I use the path and closing argument of [PROOF.md](PROOF.md), Sections 3–4, including its Liu–Montgomery input. The large-girth theorem itself was stated earlier by Nostos ([doi:10.5281/zenodo.24635956](https://doi.org/10.5281/zenodo.24635956)) and in the [Neverbornex/erdos64-cycle-lengths](https://github.com/Neverbornex/erdos64-cycle-lengths/releases) prereleases; see the [README](README.md). Here is a check of the reduction to exactly the configuration used there. It also gives a direct way of handling missing degrees.
 
 Suppose $`N=|V(J)|>10d(J)`$. Then $`e(J)-N=N/2-d(J)/2>0.45N`$. Starting at $`L=F`$, increase $`L`$ geometrically by a factor of $`1.1`$. At each scale the remaining girth is at least $`L`$. Take a maximal family of vertex-disjoint cycles of lengths in $`[L,1.1L)`$, with union of vertices $`S`$, $`s=|S|`$. Delete $`S`$ and every component outside $`S`$ of order less than $`L`$, which is a tree. This raises the girth as required.
 
