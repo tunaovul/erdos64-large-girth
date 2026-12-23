@@ -42,7 +42,12 @@ So in a counterexample every long shortest path passes close to an edge that sho
 - For regular graphs, the repository [adoshi-6/erdos-problem-64-research](https://github.com/adoshi-6/erdos-problem-64-research) reports the result when the girth grows with the number of vertices, like a power of log log n.
 - The conjecture is also known for several special classes, for example 3-connected cubic planar graphs (Heckman and Krakovski, [Electron. J. Combin. 2013](https://doi.org/10.37236/3252)).
 
-I did not find the theorem above in the literature. If you know an earlier source, please open an issue.
+After publishing this I found two earlier preprints that state the same theorem. Both are AI-assisted and not yet refereed.
+
+- Nostos, *Power-of-two cycles in graphs of large girth*, Zenodo, 29 November 2026, [doi:10.5281/zenodo.24635956](https://doi.org/10.5281/zenodo.24635956). It gives a proof with an absolute girth threshold and any maximum degree, by a different method.
+- [Neverbornex/erdos64-cycle-lengths](https://github.com/Neverbornex/erdos64-cycle-lengths/releases), prereleases of 16 December 2026. One of them claims the explicit threshold: girth at least 53 is enough.
+
+Both came before this repository (20 December 2026). The proof here was found independently and does not use them. If you know an earlier source, please open an issue.
 
 ## How it was found and checked
 
