@@ -10,5 +10,10 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-25 | Quantitative weak Lemma A and the strip theorems | `cbb7c6338d2962fd1b878b6c5df5611b86da91b974610d56ed2547ad689fb8c2` |
 | 2026-12-25 | Structure of a minimum counterexample to the weighted lemma W | `443d544c0dd0c4ecaa7567f42951439e32b5198797e9c80aa691f050239d5ae2` |
 | 2026-12-25 | Statement of the remaining lemma (return past a deleted port) | `be9b9307bff79d636ca5a8b283791d6bf80f9fa4e84b41856b3203310779f46f` |
+| 2026-12-26 | Weighted lemma: every ordinary row heavy, any number of high-degree vertices, every root degree | `6aeaab7f139139a5a57a20b5ece003fdccea794edea0cdc09407f9cac2324edf` |
+| 2026-12-26 | Weighted lemma: no high-degree vertices and no unit rows, every root degree | `e8bec2b273cb67c46d8515870abe0e09bed209edee59d69c4b0c8a5f36707e8a` |
+| 2026-12-26 | Weighted lemma: one light row with a 2-connected remainder, every root degree | `daf50f91ba7a82abce8e7cf12a71238fefe32ef318e12fcf88526f1d5461b252` |
+| 2026-12-26 | Weighted lemma: all rows of weight three, every root degree | `f3c41d54cbd53792c229ba301ae91ce88b084ed3dd14d3d0fa1ed111999f125a` |
+| 2026-12-26 | Manifest of the supporting proofs, programs, logs and referee reports (4,554 files) | `adb63484c1bade360fd2d66a95b0aaf1a808c9ae74fc38b21955b1b98226c259` |
 
 None of these documents settles Erdős problem 64. They are work in progress toward it.
