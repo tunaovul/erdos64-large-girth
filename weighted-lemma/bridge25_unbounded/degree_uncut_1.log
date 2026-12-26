@@ -1,0 +1,6 @@
+order 1 tests 922
+(2, 0) min price millionths 85092400 min gain 10
+(2, 1) min price millionths 65400400 min gain 5
+(3, 1) min price millionths 76970750 min gain 9
+(4, 2) min price millionths 68849100 min gain 8
+fails after removing two 4

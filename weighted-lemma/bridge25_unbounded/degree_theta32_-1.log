@@ -1,0 +1,8 @@
+order -1
+('h', 2, 0) layouts, pairs, min Phi HH/HO/OO, failures for +5: 6 918 23 21 12 1
+('h', 2, 1) layouts, pairs, min Phi HH/HO/OO, failures for +5: 18 2448 28 22 13 0
+('o', 2, 0) layouts, pairs, min Phi HH/HO/OO, failures for +5: 10 550 30 19 24 0
+('o', 3, 0) layouts, pairs, min Phi HH/HO/OO, failures for +5: 44 2904 11 17 23 4
+('o', 4, 0) layouts, pairs, min Phi HH/HO/OO, failures for +5: 97 7566 9 15 22 25
+('o', 4, 1) layouts, pairs, min Phi HH/HO/OO, failures for +5: 68 4488 13 21 27 8
+total layouts 243 pairs 18874 control 38

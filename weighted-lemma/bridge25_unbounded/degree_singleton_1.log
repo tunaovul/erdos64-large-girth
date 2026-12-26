@@ -1,0 +1,13 @@
+order 1 tested 968 special by hand 52
+('x1234', 1, False) count 60 min gain 7 min price 66036900
+('x1234', 2, False) count 120 min gain 14 min price 66391350
+('x1234', 3, False) count 104 min gain 14 min price 70115400
+('x1234', 3, True) count 52 min gain 21 min price 109622600
+('x1234', 4, False) count 33 min gain 13 min price 71839450
+('x1234', 4, True) count 66 min gain 13 min price 69901050
+('x1y234', 2, False) count 129 min gain 11 min price 75353100
+('x1y234', 3, False) count 165 min gain 10 min price 67138750
+('x1y234', 4, False) count 69 min gain 9 min price 64924400
+('x1z2y34', 3, False) count 104 min gain 12 min price 95792500
+('x1z2y34', 4, False) count 66 min gain 7 min price 71824550
+failures removing one unit 2

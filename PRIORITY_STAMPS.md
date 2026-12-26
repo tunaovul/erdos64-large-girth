@@ -16,4 +16,6 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-26 | Weighted lemma: all rows of weight three, every root degree | `f3c41d54cbd53792c229ba301ae91ce88b084ed3dd14d3d0fa1ed111999f125a` |
 | 2026-12-26 | Manifest of the supporting proofs, programs, logs and referee reports (4,554 files) | `adb63484c1bade360fd2d66a95b0aaf1a808c9ae74fc38b21955b1b98226c259` |
 
+The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
+
 None of these documents settles Erdős problem 64. They are work in progress toward it.

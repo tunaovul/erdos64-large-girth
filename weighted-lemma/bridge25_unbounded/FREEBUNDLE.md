@@ -1,0 +1,27 @@
+# Parallel paths at the second mass window
+
+**Proposed structural lemma.** Use the hypotheses and mass in FREETRI.md. Delete an edge from each triangle to obtain a graph $G$ with no triangles. These deletions never introduce a cycle. Call cycles in $G$ from the $P=16$ window short.
+
+## Four ordinary vertices
+
+Each short cycle has exactly four ordinary (non-high) vertices, no fifteen, and $t=1,2,3$ highs, and the number of eights is at most $3-t$. Every longer cycle **without a fifteen** has at least seven ordinary vertices. These facts also hold for non-triangular cycles of $H$ before any deletion.
+
+Indeed write $u,i,v,t$ for the ordinary, fifteen, eight and high counts as in FREETRI.md. At $P=16$ we have $4u+2i+t>16$ and $7u+8i+t+v<32$. The second gives $u\le4$. At $u=3$ it gives $i\le1$ and if $i=1$ then $t\le2$, incompatible with the first. For $u\le2$ the first already fails since $t\le u$. At $u=4$ the claim follows. For a longer cycle without a fifteen, $5u\ge4u+t>32$.
+
+On the union of short cycles switch to the metric with ordinary vertices of mass one and high vertices of mass zero. Edges still have **positive** length, the average of their endpoint masses. Thus a cycle in this union has length four or at least seven.
+
+## Bundles
+
+Join short cycles by adjacency if their symmetric difference is short. Each connected class consists of all pairs of arms in a bundle, meaning internally disjoint paths with the same two endpoints, each path of length exactly two in this new metric. A class with only one cycle can be kept separately, without choosing endpoints.
+
+Indeed, two adjacent cycles sharing an edge have common total length exactly two. Any off-circle excursion of the second has length at least two by closing on the shorter arc of the first. Therefore there is a single excursion and both arcs have length two, giving the claimed arms. This argument includes meetings at isolated high vertices since each visit to the circle divides the excursions.
+
+On a fixed short circle any two distinct such excursions have the **same** pair of ends. Assume first the end pairs differ. Each is antipodal so the pairs are disjoint, and we may orient them with starts at distance $s\in(0,1]$, and corresponding ends at the same distance. If the excursions meet in their interiors we have two walks between the starts and between the ends of combined length four. Each contains a path of length at least $4-s$ by girth, impossible. Otherwise the two excursions and these two short arcs give a cycle of length $4+2s$ strictly between four and seven. Excursions with the same ends are internally disjoint, since their union has length at most four and contains a cycle if they are distinct. An extra common vertex off that cycle or on it in addition to the two ends is impossible by the length bound and simplicity of the cycle. This proves the assertion on one circle, and propagating over neighbours proves the class description.
+
+Both ends of a bundle with at least three arms are high, or both are ordinary, by integrality of length two. With ordinary ends there are exactly three arms by the degree bound. For high ends, each arm has exactly two ordinary vertices. At most one arm can have an internal high since a pair of such arms would give four highs. An arm with no internal high will be written $x-u-v-y$. Call it perfect if $u,v$ are both sevens with exceptional turns on this path. Among the arms with no internal high, at most two are not perfect. Indeed two of them together allow at most one eight in total, and a pair containing two defective sevens would have lower sum at most sixteen. The count permits one arm containing an eight and another with a defective seven. If one such bundle has at least two perfect arms, each of them lies on a short cycle with just two highs. The meeting bound below shows that all these perfect arms are internally disjoint from the perfect arms of every other such bundle. Perfect arms have at least one exterior edge at $u$ or $v$ by (H3) on a chain of ports joining highs.
+
+## Meetings between classes
+
+Take cycles from two different classes. They can meet only at one high or along a single high-seven edge with both cycles having three highs. If they meet in at least two vertices, there is at least one excursion. Each excursion has length at least two. Two excursions would each have length two and each would give adjacency through its closure on either arc. Indeed the closure has two edges' worth of common length with the second cycle, and the remaining arcs are internally disjoint except at their ends by girth. Thus there is just one excursion and one common path. Their symmetric difference is not short and has at least seven ordinary vertices, forcing common length at most one half. Hence the common path is one edge between a high and an ordinary vertex. In the original mass metric this edge has length $5/2$, and the symmetric difference has mass at least 33. The original masses must both be 19, forcing $t=3$ and no eights on each. A single common vertex without common edges must be a high by the degree bound.
+
+For an upper bound on the number of deletions required to remove the short cycles we may count one per singleton and $j-1$ per bundle with $j$ arms. In each bundle it suffices to break all but one arm, and these choices may be made in all classes at once. This argument does not assert additivity of rank when the classes meet.

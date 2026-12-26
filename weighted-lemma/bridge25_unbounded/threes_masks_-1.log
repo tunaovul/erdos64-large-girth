@@ -1,0 +1,21 @@
+order -1 duet tests 535 control failures 4
+uncut total 1408
+uncut (0, 0) minimum prices, gains, twice half, one [61951700, 2, 48, 32]
+uncut (1, 0) minimum prices, gains, twice half, one [73522050, 6, 83, 66]
+uncut (2, 0) minimum prices, gains, twice half, one [85092400, 10, 106, 94]
+uncut (2, 1) minimum prices, gains, twice half, one [65400400, 5, 66, 54]
+uncut (3, 1) minimum prices, gains, twice half, one [76970750, 9, 101, 88]
+uncut (4, 2) minimum prices, gains, twice half, one [68849100, 8, 84, 76]
+zero-exit control failures (2, 10, 2)
+singleton total 1360
+single ('x1y234', 0) minimum prices, gains, twice half, one [86905000, 10, 133, 118]
+single ('x1y234', 1) minimum prices, gains, twice half, one [69690650, 9, 96, 88]
+single ('x1y234', 2) minimum prices, gains, twice half, one [67476300, 8, 91, 82]
+single ('x1y234', 3) minimum prices, gains, twice half, one [67138750, 10, 102, 92]
+single ('x1y234', 4) minimum prices, gains, twice half, one [64924400, 9, 85, 80]
+single ('x1z2y34', 0) minimum prices, gains, twice half, one [112373950, 14, 160, 144]
+single ('x1z2y34', 1) minimum prices, gains, twice half, one [73714000, 6, 83, 74]
+single ('x1z2y34', 2) minimum prices, gains, twice half, one [76191650, 9, 98, 86]
+single ('x1z2y34', 3) minimum prices, gains, twice half, one [64162100, 4, 73, 62]
+single ('x1z2y34', 4) minimum prices, gains, twice half, one [71824550, 7, 76, 68]
+singleton control failures 6

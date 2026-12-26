@@ -1,0 +1,5 @@
+direction -1
+HH 00=25 01=34 02=1 11=43 12=17 22=-2
+failures 0 control failures 1
+LL 00=47 01=47 02=17 03=38 04=17 11=41 12=17 13=38 14=11 23=1 24=4 33=-5 34=10 44=25
+failures 0 control failures 2

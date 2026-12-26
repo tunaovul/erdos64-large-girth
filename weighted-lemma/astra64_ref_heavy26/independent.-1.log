@@ -1,0 +1,13 @@
+h 2 0 6 918 23 21 12 1 tighter by one than published minima 1 8 12
+h 2 1 18 2448 28 22 13 0 tighter by one than published minima 2 12 18
+o 2 0 10 550 30 19 24 0 tighter by one than published minima 1 10 4
+o 3 0 44 2904 11 17 23 4 tighter by one than published minima 4 16 4
+o 4 0 97 7566 9 15 22 25 tighter by one than published minima 8 8 10
+o 4 1 68 4488 13 21 27 8 tighter by one than published minima 8 80 84
+control +5 by type 38 0 0
+totals 243 18874 38 unmodified h-o-h direct tests failing 115
+oo 2 0 65.7104 at [1, 1, 0]
+oo 3 0 80.9288 at [1, 1, 0]
+oo 4 0 80.3936 at [2, 1, 0]
+oo 4 1 71.3232 at [2, 1, 1]
+hh 110.0216

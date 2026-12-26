@@ -1,0 +1,20 @@
+oo total 2429
+  count, HH, HO, OO, payment, stronger failures 2429 -6 -14 -16 1416 42
+of total 0
+ff total 0
+fh total 98
+  count, HH, HO, OO, payment, stronger failures 98 -7 -15 -24 2425 0
+oh total 514
+  count, HH, HO, OO, payment, stronger failures 27 -5 -4 -13 2971 12
+  direct 487
+hh total 664
+  2 1
+  3 9
+  4 48
+  5 128
+  6 478
+two gathering directions OK, increasing every discount fails
+Order 1
+oo 2429 642120 10
+fh 98 1132960 0
+oh 514 733200 0

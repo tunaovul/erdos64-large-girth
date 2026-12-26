@@ -1,0 +1,4 @@
+order 1 words 2330999 tests [393, 786, 393] minima [468, 302, 1]
+order -1 words 2330999 tests [393, 786, 393] minima [468, 302, 1]
+region 9 cycle masses [9, 17, 20, 20, 21, 33, 36] unordered pairs 528
+region 5 cycle masses [5, 17, 18, 18, 19, 33, 34] unordered pairs 435

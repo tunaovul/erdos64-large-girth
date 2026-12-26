@@ -1,0 +1,4 @@
+marked False masses [18, 18, 18, 18, 18, 18, 34, 34, 34, 34] unordered pairs 946
+marked True masses [5, 18, 18, 18, 19, 19, 20, 34, 36, 36, 37, 37] unordered pairs 741
+65536 byte comparisons against the packed test
+both orders reached all classes and ring rows

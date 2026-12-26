@@ -1,0 +1,6 @@
+order -1 tests 138
+(0, 0) count 2 minimum price 72416700 minimum gain 9
+(0, 1) count 16 minimum price 70416700 minimum gain 9
+(1, 0) count 16 minimum price 68924400 minimum gain 9
+(1, 1) count 104 minimum price 66924400 minimum gain 9
+failures after removing three units 12
