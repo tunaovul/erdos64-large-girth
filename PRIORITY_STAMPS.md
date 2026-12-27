@@ -21,6 +21,8 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-27 | Weighted lemma: rows of weight one and three with few unit rows | `ba0111cbceee3f0cce2de885b615266462550ea64a4843fcaba7d7a38407eae2` |
 | 2026-12-27 | A crossing lemma for one power of two, all rows | `f7daa240af806b6e8868f714c18a94b0483e81ec000701c1277184e4349e6492` |
 | 2026-12-27 | Manifest of the supporting files (7,776 files) | `b5ba9b69c1c140e442ba1fd394f665b4d51f1c780b1bd6ec794e5e87c2e9d083` |
+| 2026-12-27 | Lean formalization in progress: the locked statement of problem 64 and 883 Lean files of the reduction (886 files, 10 open obligations) | `9ca6041dbc42372af1b0346f1ef9d59669789ad81df7ee2111b223de773df9ff` |
+| 2026-12-27 | Manifest of the supporting notes, programs and referee reports (14,977 files) | `69f45c04591a8680ed32637e0fa8aa58b1c3296a1cb274fd82e2c6644c67c09d` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
