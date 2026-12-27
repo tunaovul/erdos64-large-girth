@@ -15,6 +15,12 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-26 | Weighted lemma: one light row with a 2-connected remainder, every root degree | `daf50f91ba7a82abce8e7cf12a71238fefe32ef318e12fcf88526f1d5461b252` |
 | 2026-12-26 | Weighted lemma: all rows of weight three, every root degree | `f3c41d54cbd53792c229ba301ae91ce88b084ed3dd14d3d0fa1ed111999f125a` |
 | 2026-12-26 | Manifest of the supporting proofs, programs, logs and referee reports (4,554 files) | `adb63484c1bade360fd2d66a95b0aaf1a808c9ae74fc38b21955b1b98226c259` |
+| 2026-12-27 | Weighted lemma: one light row, any number of high-degree vertices, every root degree | `489abed8f759403580b8d63b385f2c1747c119a6553001053dc9b66e9b8e5462` |
+| 2026-12-27 | Weighted lemma: exactly two light rows, any number of high-degree vertices, every root degree | `05c249c924dfaee6ad7de6b37d3faba478f517b593b44a9da383d057d2cfa942` |
+| 2026-12-27 | Weighted lemma: rows of weight three with at most two high-degree vertices | `2ded00c41ba7ad0c53d165f8d51a89a3c5da194b6aa9eb14205d8b364a17e1ce` |
+| 2026-12-27 | Weighted lemma: rows of weight one and three with few unit rows | `ba0111cbceee3f0cce2de885b615266462550ea64a4843fcaba7d7a38407eae2` |
+| 2026-12-27 | A crossing lemma for one power of two, all rows | `f7daa240af806b6e8868f714c18a94b0483e81ec000701c1277184e4349e6492` |
+| 2026-12-27 | Manifest of the supporting files (7,776 files) | `b5ba9b69c1c140e442ba1fd394f665b4d51f1c780b1bd6ec794e5e87c2e9d083` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
