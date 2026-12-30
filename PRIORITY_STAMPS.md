@@ -32,6 +32,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-30 | Doubling in bipartite cubic graphs: subdivided cubic subgraphs from a linear system over GF(2) | `1b3de11f2fe6ebf6ef3241cb7a8bfbfddf2f9c787abea12adad845ad180b58f4` |
 | 2026-12-30 | Short-cycle components and bounded atoms in cubic graphs without power-of-two cycles | `30867a9cb26385e2ebe83916e71d3c8aced09fffc620c220590578c4560e1c10` |
 | 2026-12-30 | An upper window for cycle lengths in graphs of minimum degree three | `027b6d2479cd11b0abb56b44393d3082a6992b51ef06b2a10df1e5fd32a30fd6` |
+| 2026-12-30 | A local lemma on port pairs in power-free blocks, draft under review | `c1c5c0bb2d5d0979d3d4fbdae3eb2580cbf1451235e121cf4b7896508bdcdf73` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
