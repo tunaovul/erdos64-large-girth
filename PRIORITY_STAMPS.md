@@ -30,6 +30,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-30 | Additive complements of the squares: lower bounds for the representation excess and the counting function | `14710c409a9f2999a90f86671d2c728334a3f1505b7dd2a7ac1f1a728ed3ec99` |
 | 2026-12-30 | Additive complements of the squares: improved lower bounds, second version | `f42d5aa7493cfc6ab3dbdff858ff9a670312cfd966a614d794c76a2d3efd30ea` |
 | 2026-12-30 | Doubling in bipartite cubic graphs: subdivided cubic subgraphs from a linear system over GF(2) | `1b3de11f2fe6ebf6ef3241cb7a8bfbfddf2f9c787abea12adad845ad180b58f4` |
+| 2026-12-30 | Short-cycle components and bounded atoms in cubic graphs without power-of-two cycles | `30867a9cb26385e2ebe83916e71d3c8aced09fffc620c220590578c4560e1c10` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
