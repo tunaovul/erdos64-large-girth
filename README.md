@@ -49,6 +49,8 @@ After publishing this I found two earlier preprints that state the same theorem.
 
 Both came before this repository (20 December 2026). The proof here was found independently and does not use them. If you know an earlier source, please open an issue.
 
+Fuhong Ma, *The Erdős–Gyárfás conjecture for graphs of large girth*, [arXiv:2612.42014](https://arxiv.org/abs/2612.42014), 25 December 2026. It appeared after this repository, proves the same theorem by its own argument, and gives more, including long runs of even cycle lengths.
+
 ## How it was found and checked
 
 I used a multi-model AI system that I set up. GPT-6.3 Astra found the proofs. For each of the three files, Claude read it line by line and a separate run of Astra was asked to break it. Neither found a gap. There is no Lean proof yet, and no expert has reviewed it so far. Corrections are very welcome.
