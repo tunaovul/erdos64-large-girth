@@ -35,6 +35,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-30 | A local lemma on port pairs in power-free blocks, draft under review | `c1c5c0bb2d5d0979d3d4fbdae3eb2580cbf1451235e121cf4b7896508bdcdf73` |
 | 2026-12-30 | Many-port blocks: a red-blue counting lemma and a lift theorem for blocks with any number of ports | `bd7c600c08d9fed9f81cadc10a8cb2874f60c5a4aaad95ca0ee19bcc9d1c7b9c` |
 | 2026-12-30 | Lifting cycle lengths through blocks with variable local girth in cubic graphs | `e5ebd0171ca1db901d87f2f884e8407ac5986434fff4911e09653b6ca72fdf55` |
+| 2026-12-30 | Lean files for: an upper window for cycle lengths in graphs of minimum degree three | `4adc38592013b487a8dc5e9de0328cfe00976d44df4cd0e6ebc3ad2562500cda` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
