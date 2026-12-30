@@ -25,6 +25,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-27 | Manifest of the supporting notes, programs and referee reports (14,977 files) | `69f45c04591a8680ed32637e0fa8aa58b1c3296a1cb274fd82e2c6644c67c09d` |
 | 2026-12-30 | Cycle lengths close to a power of two in cubic graphs | `45bb1efc2c34041092663e3e85055cc257bacdee104ebbd2e524ecc89e4508b2` |
 | 2026-12-30 | Cycle lengths close to a power of two in graphs of minimum degree three | `e91a985eaa0f97fdf1c1f59f3597c77969c6b6eb6a1524a0ab7e9acf9c07d771` |
+| 2026-12-30 | Cycle lengths close to a power of two: weights, density and degrees two and three | `ca9b8d9b75315cd3d8fd2dab917c9395ba89c1ac5508856224e61a180c6b0f86` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
