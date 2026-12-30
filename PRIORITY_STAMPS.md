@@ -28,6 +28,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-30 | Cycle lengths close to a power of two: weights, density and degrees two and three | `ca9b8d9b75315cd3d8fd2dab917c9395ba89c1ac5508856224e61a180c6b0f86` |
 | 2026-12-30 | Lean files for: cycle lengths close to a power of two in graphs of minimum degree three | `cc7c9b2e5f31e3634fe9a670043dfb21fb48a2bb96a1d8ee8b0e3d013408b3cf` |
 | 2026-12-30 | Additive complements of the squares: lower bounds for the representation excess and the counting function | `14710c409a9f2999a90f86671d2c728334a3f1505b7dd2a7ac1f1a728ed3ec99` |
+| 2026-12-30 | Additive complements of the squares: improved lower bounds, second version | `f42d5aa7493cfc6ab3dbdff858ff9a670312cfd966a614d794c76a2d3efd30ea` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
