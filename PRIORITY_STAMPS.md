@@ -33,6 +33,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-30 | Short-cycle components and bounded atoms in cubic graphs without power-of-two cycles | `30867a9cb26385e2ebe83916e71d3c8aced09fffc620c220590578c4560e1c10` |
 | 2026-12-30 | An upper window for cycle lengths in graphs of minimum degree three | `027b6d2479cd11b0abb56b44393d3082a6992b51ef06b2a10df1e5fd32a30fd6` |
 | 2026-12-30 | A local lemma on port pairs in power-free blocks, draft under review | `c1c5c0bb2d5d0979d3d4fbdae3eb2580cbf1451235e121cf4b7896508bdcdf73` |
+| 2026-12-30 | Many-port blocks: a red-blue counting lemma and a lift theorem for blocks with any number of ports | `bd7c600c08d9fed9f81cadc10a8cb2874f60c5a4aaad95ca0ee19bcc9d1c7b9c` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
