@@ -45,6 +45,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-31 | Note: transfer constructions and a census of two-terminal pieces, refereed, 30 Dec 2026 | `ca97fb2ba5a22ab19416b51692fc8f991f875545a0a7840ebdaae0d4ee72734a` |
 | 2026-12-31 | Cycle lengths through two prescribed edges, and paths across four ports, in cubic graphs without short even cycles | `8f5a67996c6a1ea2c6848bf6a54268ad83dedad2169cca9648d18d630808a786` |
 | 2026-12-31 | Cubic graphs minus an edge, windows avoiding an edge, graphs with many triangles: notes and referee report | `6cde23abdad612b0ef56705fe6e77e42d19d10a500dd16c282f868997a7083e4` |
+| 2026-12-31 | Graphs with at most two vertices of low degree: notes and referee report | `dbdf3c781f5a5b8b8b6243cfb3ad980750c8444efc16f4aed65ebec0dac1e9f1` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
