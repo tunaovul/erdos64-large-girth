@@ -47,6 +47,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-31 | Cubic graphs minus an edge, windows avoiding an edge, graphs with many triangles: notes and referee report | `6cde23abdad612b0ef56705fe6e77e42d19d10a500dd16c282f868997a7083e4` |
 | 2026-12-31 | Graphs with at most two vertices of low degree: notes and referee report | `dbdf3c781f5a5b8b8b6243cfb3ad980750c8444efc16f4aed65ebec0dac1e9f1` |
 | 2026-12-31 | Lifting tools: pairing by parity and three lemmas on path lengths, with two reviews | `75519ab1d97df12a051dfe8db041766f2877c8bd7a2524a4b7445f26e9f959a5` |
+| 2026-12-31 | Few vertices of low degree: short cycles in smallest failures, and a gap theorem for bounded degree, two reviews | `20734dcd6ef0159af96e03c6d03ffac621592425c78f69508ce641df73e071dd` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
