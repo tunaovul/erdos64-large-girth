@@ -38,6 +38,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-30 | Lean files for: an upper window for cycle lengths in graphs of minimum degree three | `4adc38592013b487a8dc5e9de0328cfe00976d44df4cd0e6ebc3ad2562500cda` |
 | 2026-12-31 | Note A2: large girth with few vertices of degree at most two, refereed, 30 Dec 2026 | `781ac4ec41d6404fa40c100b9881bc9c7090331b871b235dd3982ec9e7f55e82` |
 | 2026-12-31 | Note GH: port lemma for blocks of any degree, refereed, 30 Dec 2026 | `cf1709c5308954b2357a6e7b354d326138c01b702ffa7dbea17885c27059b653` |
+| 2026-12-31 | Note: cubic graphs of small orientable genus, refereed, with certificate, 30 Dec 2026 | `bb8213115ee79d4327b6545006f052797e88105310c8eb0b9c61f647c817af7f` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
