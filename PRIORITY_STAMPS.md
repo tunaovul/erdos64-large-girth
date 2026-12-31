@@ -37,6 +37,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-30 | Lifting cycle lengths through blocks with variable local girth in cubic graphs | `e5ebd0171ca1db901d87f2f884e8407ac5986434fff4911e09653b6ca72fdf55` |
 | 2026-12-30 | Lean files for: an upper window for cycle lengths in graphs of minimum degree three | `4adc38592013b487a8dc5e9de0328cfe00976d44df4cd0e6ebc3ad2562500cda` |
 | 2026-12-31 | Note A2: large girth with few vertices of degree at most two, refereed, 30 Dec 2026 | `781ac4ec41d6404fa40c100b9881bc9c7090331b871b235dd3982ec9e7f55e82` |
+| 2026-12-31 | Note GH: port lemma for blocks of any degree, refereed, 30 Dec 2026 | `cf1709c5308954b2357a6e7b354d326138c01b702ffa7dbea17885c27059b653` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
