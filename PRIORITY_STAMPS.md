@@ -42,6 +42,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-31 | Note: lift and coverage for hosts of minimum degree three, refereed, 30 Dec 2026 | `f74fa1e6f8978de283337ed5473b7d33b8bc49a5c505d5503de9948b30fb2921` |
 | 2026-12-31 | Note: lift with chains as edge data, refereed, 30 Dec 2026 | `2102ec147537c6fc06cd9a735db972a3afcffd8de004315823440f897cc248ee` |
 | 2026-12-31 | Note B1: two-edge cuts reduce to decorated collapse, refereed, 30 Dec 2026 | `7bed46f2caf984e61fd5c61ea322f4c50eb74478a7c3d05b89795d2d3f377c1d` |
+| 2026-12-31 | Note: transfer constructions and a census of two-terminal pieces, refereed, 30 Dec 2026 | `ca97fb2ba5a22ab19416b51692fc8f991f875545a0a7840ebdaae0d4ee72734a` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
