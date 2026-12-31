@@ -40,6 +40,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-31 | Note GH: port lemma for blocks of any degree, refereed, 30 Dec 2026 | `cf1709c5308954b2357a6e7b354d326138c01b702ffa7dbea17885c27059b653` |
 | 2026-12-31 | Note: cubic graphs of small orientable genus, refereed, with certificate, 30 Dec 2026 | `bb8213115ee79d4327b6545006f052797e88105310c8eb0b9c61f647c817af7f` |
 | 2026-12-31 | Note: lift and coverage for hosts of minimum degree three, refereed, 30 Dec 2026 | `f74fa1e6f8978de283337ed5473b7d33b8bc49a5c505d5503de9948b30fb2921` |
+| 2026-12-31 | Note: lift with chains as edge data, refereed, 30 Dec 2026 | `2102ec147537c6fc06cd9a735db972a3afcffd8de004315823440f897cc248ee` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
