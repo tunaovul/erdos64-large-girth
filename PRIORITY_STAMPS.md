@@ -59,6 +59,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2027-01-01 | Carving width five and the reduction to single paths, with review | `aa233c3ceff7d7318e344c4d9f12301ce3a0d97317d502f39a7326c061d8dd80` |
 | 2027-01-01 | Cycle lengths in graphs of maximum degree 3 and bounded linear width, with review | `03d90bf34d6d59c3c5f781ad4e97e7063a6df421bedcc418dc6abc09291cf0d2` |
 | 2027-01-01 | One sufficient statement with vertex weights for power-of-two cycles, reduction proved, two reviews | `f200107fd1b6ccc582dfab8db4096c654180c3755ec147ebf3196b040f03dd3a` |
+| 2027-01-01 | Cycle lengths 4 or divisible by 8 in graphs with one vertex of degree at least 4, three reviews | `773b80448c95b2739e1497e3c22ff6925531dcb195928318af1feb78a394ce2e` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
