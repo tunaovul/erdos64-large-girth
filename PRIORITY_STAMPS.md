@@ -56,6 +56,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2027-01-01 | Cubic graphs with balanced edge residues modulo 8, complete description from order 16 on, two reviews | `f7d852b41d5ddecb0a5d50328d620983d2650df25c417609ff4fd31bf18a4f8e` |
 | 2027-01-01 | Cycle lengths 4 or divisible by 8 in graphs of treewidth at most 4 and small deficit, with review | `ee9aa312c180f69468abbf056d82ffab04a2725131d47afeff8564f1cab8dc11` |
 | 2027-01-01 | Even cycle lengths in intervals, cubic graphs of carving width at most 4, with review | `6676eea346a1435739f04f4522ce05451e5d9e9c9bc75ef4e21f1e391b2aed06` |
+| 2027-01-01 | Carving width five and the reduction to single paths, with review | `aa233c3ceff7d7318e344c4d9f12301ce3a0d97317d502f39a7326c061d8dd80` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
