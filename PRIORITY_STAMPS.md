@@ -49,6 +49,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2026-12-31 | Lifting tools: pairing by parity and three lemmas on path lengths, with two reviews | `75519ab1d97df12a051dfe8db041766f2877c8bd7a2524a4b7445f26e9f959a5` |
 | 2026-12-31 | Few vertices of low degree: short cycles in smallest failures, and a gap theorem for bounded degree, two reviews | `20734dcd6ef0159af96e03c6d03ffac621592425c78f69508ce641df73e071dd` |
 | 2026-12-31 | Cycle lengths in cubic graphs: lengths 4 and 0 mod 8, intervals at bounded width, with reviews, and two drafts | `2eb590a6071a284fdd4299bcc24e3c2687a75225c6cc811416722f4d60c4b640` |
+| 2027-01-01 | Even cycle lengths in large 3-connected graphs of bounded treewidth and bounded degree, with two reviews | `e526978754d557f1b8f70f5b2f5aae26f59442cc6d5fd0d015931715f79c8e9d` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
