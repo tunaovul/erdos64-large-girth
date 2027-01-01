@@ -52,6 +52,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2027-01-01 | Even cycle lengths in large 3-connected graphs of bounded treewidth and bounded degree, with two reviews | `e526978754d557f1b8f70f5b2f5aae26f59442cc6d5fd0d015931715f79c8e9d` |
 | 2027-01-01 | Even cycle lengths in large 3-connected cubic graphs of bounded carving width, full text with reviews | `80855dc67aa79b4cd3198178bf8430ced6ab13d92b3e05eeb4e026f1ab1e0e59` |
 | 2027-01-01 | Shortest and longest paths in cubic graphs of bounded carving width, with review | `c9a85533bb851691e7456205b2ed5bf232c14599017f1b8a30640efd7f13d53e` |
+| 2027-01-01 | Cycle lengths divisible by 8 in cubic graphs with only trivial small edge cuts, two arguments, two reviews | `8a175142b47c3c2b133933ef2e606eb048ef7734bc894b68a4c78159cec89295` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
