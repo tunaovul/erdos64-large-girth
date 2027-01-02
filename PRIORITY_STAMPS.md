@@ -72,6 +72,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2027-01-02 | Small separators and merging of vertices of large degree, with review | `16e977c91e9f01fc0538b3637a9a4a5838919eb71d99e7845d238286788a647c` |
 | 2027-01-02 | Closing paths with adjustable blocks through a connected remainder, length estimates, with review | `ce54d8e23c9ad0bf75879ded2a892c7013ce76a14d236dbe2bf6f5548ab5526a` |
 | 2027-01-02 | Nested ladders on a shortest path and regions of slow growth in large graphs, with review | `021bac62a82f4e85ddf912e9f945809064a7f428d527f58c7552d7fa669842b6` |
+| 2027-01-02 | Packing of short disjoint cycles with explicit constants at every order, with reviews | `cd92b643643c030c3117096a6801fcde79259b9bab0bf10d19c74e5c18b562e1` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
