@@ -62,6 +62,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2027-01-01 | Cycle lengths 4 or divisible by 8 in graphs with one vertex of degree at least 4, three reviews | `773b80448c95b2739e1497e3c22ff6925531dcb195928318af1feb78a394ce2e` |
 | 2027-01-01 | Notes on cycle lengths in regions of graphs of maximum degree three, with referee reports | `1819f9e18368e84d286460a05e14c63ba0a6fa00eabfdefaeb9f9b36aed29d43` |
 | 2027-01-02 | Cycle lengths in graphs with few vertices of low degree: collected texts with referee reports | `f11a6e95ca34d451d9fca1533ee78d99f3f40ec313309d1172b014683791baa1` |
+| 2027-01-02 | One sufficient statement about cycle lengths for all orders and degrees, reduction with review | `644171eb3e3bfa9f42ca2d03e8e14d57ce0a14a7cdef1ac9e71da658350f1ada` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
