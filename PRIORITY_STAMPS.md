@@ -65,6 +65,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2027-01-02 | One sufficient statement about cycle lengths for all orders and degrees, reduction with review | `644171eb3e3bfa9f42ca2d03e8e14d57ce0a14a7cdef1ac9e71da658350f1ada` |
 | 2027-01-02 | Counting paths between marked vertices in small regions, with review | `2ac3173f0c49a749b9796807700affe0a001b601b1c4ca66953720eb63690f26` |
 | 2027-01-02 | Even cycle lengths in graphs whose vertices of large degree are arbitrary in number, with reviews | `b63bdbb213b04f8fc8be9889c110e67010a7451019b501849e9a3a73341efef6` |
+| 2027-01-02 | Cycles through disjoint blocks with independent path choices, with reviews | `5707ec4f555b8533fd0fd5f2ec7c2f418ec81d8b86640bcf33d1991ff79200f6` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
