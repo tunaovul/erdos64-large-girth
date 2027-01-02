@@ -68,6 +68,7 @@ SHA-256 digests of unpublished documents on Erdős problem 64, recorded here so 
 | 2027-01-02 | Cycles through disjoint blocks with independent path choices, with reviews | `5707ec4f555b8533fd0fd5f2ec7c2f418ec81d8b86640bcf33d1991ff79200f6` |
 | 2027-01-02 | Cycles through many disjoint blocks in graphs of minimum degree three, with reviews | `ba8bacb6434ae302d0f6aa454c53537bb1169da1c06eed35da6c4895cd7b97e3` |
 | 2027-01-02 | Vertices of large degree and regions of bounded degree: order bounds, with review | `5d108c95d8e5be5fc4077fdfc11933869a0ede77189c8d4129cd5a6819f61857` |
+| 2027-01-02 | Even cycles with many single visits to disjoint blocks, and degree counts, with review | `15da5797fe4b360a4abdbc9402321b9d63c51b802160e212e645b09de6de36fe` |
 
 The 26 December documents are now public in [weighted-lemma/](weighted-lemma/README.md), unchanged.
 
